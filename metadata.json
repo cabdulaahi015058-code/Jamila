@@ -1,0 +1,6 @@
+{
+  "name": "Hadiyad Qaas Ah — Jamila",
+  "description": "Hadiyad dijitaal ah oo jacayl iyo xushmad leh oo ku socota Jamila, Xiddigta Togdheer — Reer Burco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
